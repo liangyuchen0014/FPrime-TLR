@@ -33,9 +33,8 @@ This matrix records the implementation status of the public-release plan.
   (also recorded in FPrime-TLR-1.0.0.zip.sha256). The remote ZIP is byte-identical
   to the local archive, and its sidecar content is byte-identical to the local sidecar.
 
-The remote main head is 9672c8ca070e072ad24e4ab4f0d29127074498aa, while the
-1.0.0 tag still resolves to 652780f017f97a4403432c741e188af8aab3e32f. The tag
-tree predates the canonical rules, review schema, verifier hardening, and current
-bilingual documentation. The attached dataset asset is valid; O6 becomes fully
-complete after the release tag and repository source tree are made consistent.
+The remote main branch is newer than the 1.0.0 tag. The tag tree predates the
+canonical rules, review schema, verifier hardening, and current bilingual
+documentation. The attached dataset asset is valid; O6 becomes fully complete
+after the release tag and repository source tree are made consistent.
 
