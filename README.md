@@ -185,10 +185,6 @@ The release is self-contained for dataset use: it includes the selected source s
 
 ## Citation
 
-Cite the exact dataset release used in your experiment:
-
-    Liang, Yuchen. FPrime-TLR: A Multi-Granularity Traceability Link Recovery Dataset for Flight Software. Version 1.0.0, 2026.
-
 See CITATION.cff. A DOI can be added after archival deposition. For the source framework, cite NASA F´ v4.4.2 using the upstream reference listed in CITATION.cff.
 
 ## License and attribution
