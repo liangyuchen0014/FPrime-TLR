@@ -185,10 +185,6 @@ Release 包已经自包含数据集使用所需的选定源码快照、规范化
 
 ## 引用
 
-请引用你实验使用的具体数据集版本：
-
-    Liang, Yuchen. FPrime-TLR: A Multi-Granularity Traceability Link Recovery Dataset for Flight Software. Version 1.0.0, 2026.
-
 详见 CITATION.cff。归档 DOI 分配后再补充 DOI。NASA F Prime 源框架请按 CITATION.cff 中的上游引用信息引用。
 
 ## 许可证与署名
