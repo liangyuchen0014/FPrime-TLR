@@ -29,8 +29,8 @@ This matrix records the implementation status of the public-release plan.
 - Requirement–function links: 858
 - Requirement–file links: 163 (projection of function links)
 - Direct requirement–design links: 156
-- Release archive SHA-256: recorded in the sidecar file
-  FPrime-TLR-1.0.0.zip.sha256 and checked against the downloaded asset.
+- Release archive SHA-256: 6a417f229a3b964f6e56a914d0db1629b1a4d2f4bcd16cf18a2cad5be2f3a21b
+  (also recorded in FPrime-TLR-1.0.0.zip.sha256).
 
 At the time of this audit, the visible GitHub ZIP asset still has the old
 digest 29becded4b758a61de9283086007a399bee3eae590dc07fe45ff3b06dc14e1fc.
