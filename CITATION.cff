@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+title: "FPrime-TLR: A Multi-Granularity Traceability Link Recovery Dataset for Flight Software"
+type: dataset
+authors:
+  - family-names: Liang
+    given-names: Yuchen
+    affiliation: Beihang University
+version: 1.0.0
+date-released: 2026-12-22
+repository-code: https://github.com/liangyuchen0014/FPrime-TLR
+url: https://github.com/liangyuchen0014/FPrime-TLR/releases
+license: Apache-2.0
+keywords:
+  - requirements traceability
+  - traceability link recovery
+  - flight software
+  - NASA F Prime
+  - software engineering datasets
+message: "Please cite the exact FPrime-TLR dataset release used in your experiment. A Zenodo DOI will be added after archival deposit."
+references:
+  - type: software
+    title: "F´: A Flight-Proven, Multi-Platform, Open-Source Flight Software Framework"
+    authors:
+      - name: "The F´ Framework Team"
+    version: "4.4.2"
+    date-released: 2026-11-04
+    repository-code: https://github.com/nasa/fprime/tree/f22ce8f2f2943e641d454e9daa7f129e6c878d32

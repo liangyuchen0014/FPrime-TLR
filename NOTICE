@@ -1,0 +1,23 @@
+FPrime-TLR: A Multi-Granularity Traceability Link Recovery Dataset for Flight Software
+Copyright 2026 Liang Yuchen, Beihang University.
+
+This dataset includes selected source and interface declarations derived from
+NASA F Prime v4.4.2. The upstream copyright, license, and notice are retained
+in third_party/fprime/LICENSE.txt and third_party/fprime/NOTICE.txt in each
+dataset release.
+
+FPrime-TLR is an independent research dataset. NASA, JPL, Caltech, and F Prime
+are referenced for source attribution only; this project does not imply
+endorsement by those organizations.
+
+Upstream F Prime notice (v4.4.2):
+
+Copyright (c) 2026 California Institute of Technology (“Caltech”). U.S. Government sponsorship acknowledged.
+
+All rights reserved.
+
+Neither the name of Caltech nor its operating division, the Jet Propulsion Laboratory, nor the names of its
+contributors may be used to endorse or promote products derived from this software without specific prior written
+permission.
+
+This product includes cryptographic software written by  Eric Young (eay@cryptsoft.com)
