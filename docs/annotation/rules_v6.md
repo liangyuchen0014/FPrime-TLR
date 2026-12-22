@@ -1,6 +1,6 @@
 # FPrime-TLR annotation rules v6
 
-This revision inherits `annotation_rules_v5.md` and its base, `annotation_rules_v4.md`. P-08 applies from batch 5 onward. The single final adjudication and the burden of proof remain unchanged.
+This revision inherits `rules_v5.md` and its base, `rules_v4.md`. P-08 applies from batch 5 onward. The single final adjudication and the burden of proof remain unchanged.
 
 ## **P-08**: explicit triggering events
 

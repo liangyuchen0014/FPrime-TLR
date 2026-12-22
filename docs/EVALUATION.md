@@ -1,6 +1,6 @@
 # Evaluation protocol
 
-Use ground_truth/evaluation_scope.csv to build a layer-specific evaluation set. Include only requirements whose selected layer has a confirmed positive set. Report selected requirement IDs and whether the experiment uses raw_text or masked_text.
+Use ground_truth/evaluation_scope.csv to build a layer-specific evaluation set. Include only requirements whose selected layer has a confirmed positive set. Report selected requirement IDs and whether the experiment uses raw_text or masked_text. The repository does not ship a ranking evaluator; prediction files and metric computation remain the responsibility of each experiment.
 
 - Function retrieval: 130 requirements and 858 positives.
 - File retrieval: 130 requirements and 163 positives.

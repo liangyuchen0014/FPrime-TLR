@@ -1,6 +1,6 @@
 # FPrime-TLR annotation rules v5
 
-This document inherits every rule in `annotation_rules_v4.md`. The additions below govern the accepted P6/P7 clarifications and the final review of batch 3 and all later batches.
+This document inherits every rule in `rules_v4.md`. The additions below govern the accepted P6/P7 clarifications and the final review of batch 3 and all later batches.
 
 ## **P-06**: verified template calls
 

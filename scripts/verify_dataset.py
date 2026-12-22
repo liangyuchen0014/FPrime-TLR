@@ -137,6 +137,17 @@ def verify_manifest(root: Path) -> None:
         item = root / name
         if not item.is_file() or sha256(item) != expected:
             fail(f"manifest drift: {name}")
+    checksum_path = root / "SHA256SUMS"
+    if not checksum_path.is_file():
+        fail("SHA256SUMS is required")
+    checks = {}
+    for line in checksum_path.read_text(encoding="utf-8").splitlines():
+        digest, separator, name = line.partition("  ")
+        if not separator or len(digest) != 64:
+            fail("invalid SHA256SUMS row")
+        checks[name] = digest
+    if checks != listing:
+        fail("SHA256SUMS does not match manifest")
 
 
 def verify(root: Path) -> dict:

@@ -509,7 +509,8 @@
       "coverage_note": "All 138 requirements are released. Layer-specific evaluation excludes documented empty or layer-excluded cases rather than treating them as ordinary negatives."
     },
     "evidence_path": "evidence/evidence.jsonl",
-    "rules": ["docs/annotation/rules_v3.md", "docs/annotation/rules_v4.md", "docs/annotation/rules_v5.md", "docs/annotation/rules_v6.md"]
+    "rules": ["docs/annotation/rules.md", "docs/annotation/rule_history.md"],
+    "historical_rule_snapshots": ["docs/annotation/rules_v3.md", "docs/annotation/rules_v4.md", "docs/annotation/rules_v5.md", "docs/annotation/rules_v6.md"]
   },
   "license": {
     "project": "Apache-2.0",
