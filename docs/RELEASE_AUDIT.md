@@ -6,7 +6,7 @@ This matrix records the implementation status of the public-release plan.
 |---|---|---|---|
 | O2 | Independent public repository with docs, deterministic build tools, verifier, rules, and protocol templates | Repository root and scripts/, docs/, annotation/ | Complete |
 | O2 | Semantic annotation orchestration excluded | No stage2_multiagent workflow or raw packets in the public repository | Complete |
-| O3 | Versioned dataset archive with source, inputs, truth, evidence, metadata, notices, and checksums | GitHub Release 1.0.0 and manifest.json | Complete |
+| O3 | Versioned dataset archive with source, inputs, truth, evidence, metadata, notices, and checksums | Local archive is complete; the GitHub Release asset is stale | Pending asset synchronization |
 | O4 | English and Chinese public documentation | README.md, README.zh-CN.md, docs/DATA_SCHEMA.md, docs/EVALUATION.md, docs/CONSTRUCTION.md, docs/LICENSING.md | Complete |
 | O4 | Canonical rules and revision history | docs/annotation/rules.md, docs/annotation/rule_history.md, historical snapshots | Complete |
 | O5 | Independent clean-directory verification | scripts/verify_dataset.py passes staging and fresh ZIP extraction | Complete |
