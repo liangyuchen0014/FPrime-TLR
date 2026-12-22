@@ -12,7 +12,7 @@ This matrix records the implementation status of the public-release plan.
 | O5 | Independent clean-directory verification | scripts/verify_dataset.py passes staging and fresh ZIP extraction | Complete |
 | O5 | Source excerpts, hashes, projection, evaluation scope, and manifest checks | Public verifier and unit tests | Complete |
 | O6 | GitHub repository published | main branch at https://github.com/liangyuchen0014/FPrime-TLR | Complete |
-| O6 | GitHub Release published | v1.0.0 with ZIP and SHA-256 sidecar | Complete |
+| O6 | GitHub Release published | v1.0.0 exists, but its assets still need replacement with the current archive | Pending asset synchronization |
 
 ## Public boundaries
 
@@ -29,10 +29,11 @@ This matrix records the implementation status of the public-release plan.
 - Requirement–function links: 858
 - Requirement–file links: 163 (projection of function links)
 - Direct requirement–design links: 156
-- Release archive SHA-256: b1c7176b533baed0ecc1c19ea08beb541d5b73083c2a085d9c5b5763a2ab7dbd
+- Release archive SHA-256: recorded in the sidecar file
+  FPrime-TLR-1.0.0.zip.sha256 and checked against the downloaded asset.
 
-The digest above is the local release-staging archive digest. The GitHub asset
-must be replaced with this archive before the release audit is considered
-cryptographically synchronized; the currently visible remote asset has a
-different digest.
+At the time of this audit, the visible GitHub ZIP asset still has the old
+digest 29becded4b758a61de9283086007a399bee3eae590dc07fe45ff3b06dc14e1fc.
+After replacing both Release assets, rerun the verifier against a fresh
+download and update the O6 row to Complete.
 
