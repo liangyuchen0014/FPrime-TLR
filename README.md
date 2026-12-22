@@ -124,7 +124,7 @@ The dataset combines deterministic static extraction with multi-agent semantic r
 7. Human review supervises the rule set and accepts completed batches.
 8. Targeted amendments are created only for confirmed defects; original accepted snapshots remain immutable.
 
-The public repository includes the complete consolidated rules, rule history, protocol templates, and output schema. Raw model packets, routing logs, and intermediate exchanges remain outside the public release.
+The public repository includes the complete consolidated rules, rule history, protocol templates, and output schema. Prompt files are internal protocol templates, not standalone annotation programs. Raw model packets, routing logs, and intermediate exchanges remain outside the public release.
 
 Initial same-component agent agreement was Cohen's kappa 0.8913 for function votes over 2,474 candidate pairs and 0.9132 for binary direct-design votes over 3,020 candidate pairs. These figures measure initial review-agent agreement, not annotation accuracy or human inter-rater reliability.
 
