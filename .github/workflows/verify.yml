@@ -18,14 +18,14 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          mkdir -p \"$RUNNER_TEMP/fprime-tlr\"
+          mkdir -p "$RUNNER_TEMP/fprime-tlr"
           curl --fail --location --retry 3 \
-            -o \"$RUNNER_TEMP/fprime-tlr/FPrime-TLR-1.0.0.zip\" \
+            -o "$RUNNER_TEMP/fprime-tlr/FPrime-TLR-1.0.0.zip" \
             https://github.com/liangyuchen0014/FPrime-TLR/releases/download/1.0.0/FPrime-TLR-1.0.0.zip
           curl --fail --location --retry 3 \
-            -o \"$RUNNER_TEMP/fprime-tlr/FPrime-TLR-1.0.0.zip.sha256\" \
+            -o "$RUNNER_TEMP/fprime-tlr/FPrime-TLR-1.0.0.zip.sha256" \
             https://github.com/liangyuchen0014/FPrime-TLR/releases/download/1.0.0/FPrime-TLR-1.0.0.zip.sha256
-          (cd \"$RUNNER_TEMP/fprime-tlr\" && sha256sum -c FPrime-TLR-1.0.0.zip.sha256)
-          unzip -q \"$RUNNER_TEMP/fprime-tlr/FPrime-TLR-1.0.0.zip\" -d \"$RUNNER_TEMP/fprime-tlr\"
+          (cd "$RUNNER_TEMP/fprime-tlr" && sha256sum -c FPrime-TLR-1.0.0.zip.sha256)
+          unzip -q "$RUNNER_TEMP/fprime-tlr/FPrime-TLR-1.0.0.zip" -d "$RUNNER_TEMP/fprime-tlr"
           python scripts/verify_dataset.py \
-            --dataset-dir \"$RUNNER_TEMP/fprime-tlr/FPrime-TLR-1.0.0\"
+            --dataset-dir "$RUNNER_TEMP/fprime-tlr/FPrime-TLR-1.0.0"
